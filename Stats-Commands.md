@@ -1,12 +1,12 @@
 These commands display data from Table Bot's race database. As of now, only races played as part of Lounge events are counted. 
 
-##Popularity Commands
+## Popularity Commands
 
 `?populartracks <rt/ct> (tier) (days)` — Displays the most played tracks
 
 `?unpopulartracks <rt/ct> (tier) (days)` — Displays the least played tracks
 
-##Track Commands
+## Track Commands
 
 `?besttracks <rt/ct> (playername) (tier) (days)`: abbr. `bt` — Displays your top tracks based on your average points on the track. 
 
@@ -21,6 +21,6 @@ For the commands above:
 - Specify days (7d, 31d, etc.) to look up only information in the last # of days.
 - You can supply min=25 to only consider players who have played a track 25 times or more
 
-##Misc Commands
+## Misc Commands
 
 `?record <opponentName>` — Displays your Win/Loss record against another Lounge player. 
