@@ -5,13 +5,13 @@
 * Abbreviated versions of commands are noted if applicable (eg. you may use `?sw` instead of `?startwar`).
 * When applicable, you can use player names instead of player numbers (eg. `?edit John 1 18` instead of `?edit 1 1 18`
 
-## Main Commands: 
+## Main Commands
 
 `startwar <format> <numberOfTeams> (room) (gps=numberOfGPs)`: abbr. `sw` — This loads the room and starts a war. Format must be FFA, 2, 3, 4, or 6. NumberOfTeams is how many teams are playing. In Lounge, you will not be able to start a war for anyone else. The gps= default is 3. Room can be specified with a fc, lounge name, or Wiimfi room id (rxx). 
 
 `warpicture`: abbr. `wp` — This will update the room with any races that have been played, then display the table along with any errors that the room had. Please read the errors carefully, they may affect the table. To display both Lounge names and mii names (useful for comparing against a picture): “miis=yes loungenames=yes” after wp
 
-## Utility Commands: 
+## Utility Commands
 
 `reset` — Resets the bot for the channel. Useful if you made a mistake, or if something odd is happening. 
 
