@@ -1,4 +1,4 @@
-## Welcome to the MKW-Table-Bot wiki!
+Welcome to the MKW-Table-Bot wiki!
 
 [**Invite the Bot**](https://discord.com/api/oauth2/authorize?client_id=735782213118853180&permissions=274878031936&scope=bot)
 
