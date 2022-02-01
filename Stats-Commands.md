@@ -2,17 +2,17 @@ These commands display data from Table Bot's race database. As of now, only race
 
 ## Popularity Commands
 
-`?populartracks <rt/ct> (tier) (days)` — Displays the most played tracks
+`populartracks <rt/ct> (tier) (days)` — Displays the most played tracks
 
-`?unpopulartracks <rt/ct> (tier) (days)` — Displays the least played tracks
+`unpopulartracks <rt/ct> (tier) (days)` — Displays the least played tracks
 
 ## Track Commands
 
-`?besttracks <rt/ct> (playername) (tier) (days)`: abbr. `bt` — Displays your top tracks based on your average points on the track. 
+`besttracks <rt/ct> (playername) (tier) (days)`: abbr. `bt` — Displays your top tracks based on your average points on the track. 
 
-`?worsttracks <rt/ct> (playername) (tier) (days)`: abbr. `wt` — Displays your worst tracks sorted by average points. 
+`worsttracks <rt/ct> (playername) (tier) (days)`: abbr. `wt` — Displays your worst tracks sorted by average points. 
 
-`?topplayers <trackname> (tier) (days)`: abbr. `tp` — Displays the top players for a track based on how many points they score on the track on average.
+`topplayers <trackname> (tier) (days)`: abbr. `tp` — Displays the top players for a track based on how many points they score on the track on average.
 
 For the commands above:
 
@@ -23,4 +23,4 @@ For the commands above:
 
 ## Misc Commands
 
-`?record <opponentName>` — Displays your Win/Loss record against another Lounge player. 
+`record <opponentName>` — Displays your Win/Loss record against another Lounge player. 
